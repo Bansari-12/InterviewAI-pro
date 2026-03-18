@@ -1,0 +1,8 @@
+streamlit
+openai
+speechrecognition
+pydub
+PyPDF2
+streamlit_chat
+matplotlib
+google-generativeai
